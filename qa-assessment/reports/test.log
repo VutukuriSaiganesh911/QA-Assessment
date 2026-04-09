@@ -1,0 +1,746 @@
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (346ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "invalid@email.com", "password": "wrongpass"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 400 26
+INFO     ReqResClient:logger.py:26 RESPONSE 400 (253ms)  body={"error":"user not found"}
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": ""}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 400 28
+INFO     ReqResClient:logger.py:26 RESPONSE 400 (261ms)  body={"error":"Missing password"}
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 400 37
+INFO     ReqResClient:logger.py:26 RESPONSE 400 (270ms)  body={"error":"Missing email or username"}
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (295ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (296ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (15ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/999  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/999 HTTP/1.1" 404 2
+INFO     ReqResClient:logger.py:26 RESPONSE 404 (23ms)  body={}
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/1 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (12ms)  body={"data":{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (11ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/3  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/3 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (10ms)  body={"data":{"id":3,"email":"emma.wong@reqres.in","first_name":"Emma","last_name":"Wong","avatar":"https://reqres.in/img/faces/3-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of painf
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/4  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/4 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (22ms)  body={"data":{"id":4,"email":"eve.holt@reqres.in","first_name":"Eve","last_name":"Holt","avatar":"https://reqres.in/img/faces/4-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of painful
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/5  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/5 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (23ms)  body={"data":{"id":5,"email":"charles.morris@reqres.in","first_name":"Charles","last_name":"Morris","avatar":"https://reqres.in/img/faces/5-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playboo
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/6  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/6 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (21ms)  body={"data":{"id":6,"email":"tracey.ramos@reqres.in","first_name":"Tracey","last_name":"Ramos","avatar":"https://reqres.in/img/faces/6-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET (no auth) https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (266ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET (fake token) https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (13ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (267ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     ReqResClient:reqres_client.py:95 Logged out — token cleared
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (14ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users?page=2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users?page=2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (20ms)  body={"page":2,"per_page":6,"total":12,"total_pages":2,"data":[{"id":7,"email":"michael.lawson@reqres.in","first_name":"Michael","last_name":"Lawson","avatar":"https://reqres.in/img/faces/7-image.jpg"},{"id":8,"email":"lindsay.ferguson@reqres.in","first_name":"Lindsay","last_name":"Ferguson","avatar":"ht
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users?page=1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users?page=1 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (22ms)  body={"page":1,"per_page":6,"total":12,"total_pages":2,"data":[{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users?page=2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users?page=2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (19ms)  body={"page":2,"per_page":6,"total":12,"total_pages":2,"data":[{"id":7,"email":"michael.lawson@reqres.in","first_name":"Michael","last_name":"Lawson","avatar":"https://reqres.in/img/faces/7-image.jpg"},{"id":8,"email":"lindsay.ferguson@reqres.in","first_name":"Lindsay","last_name":"Ferguson","avatar":"ht
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/register  body={"email": "sydney@fife", "password": "pistol"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/register HTTP/1.1" 400 57
+INFO     ReqResClient:logger.py:26 RESPONSE 400 (282ms)  body={"error":"Note: Only defined users succeed registration"}
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/register  body={"email": "nopassword@test.com", "password": ""}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/register HTTP/1.1" 400 28
+INFO     ReqResClient:logger.py:26 RESPONSE 400 (268ms)  body={"error":"Missing password"}
+INFO     HttpbinClient:logger.py:20 REQUEST  GET (short timeout) https://httpbin.org/delay/10  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+INFO     ChaosTest:test_chaos.py:26 ✓ Timeout raised and caught — system handles slow APIs correctly
+WARNING  utils.retry:retry.py:42 [retry] flaky_call failed on attempt 1/3: Simulated network error
+DEBUG    utils.retry:retry.py:46 [retry] Waiting 0.1s before retry...
+WARNING  utils.retry:retry.py:42 [retry] flaky_call failed on attempt 2/3: Simulated network error
+DEBUG    utils.retry:retry.py:46 [retry] Waiting 0.2s before retry...
+INFO     utils.retry:retry.py:38 [retry] flaky_call succeeded on attempt 3
+INFO     ChaosTest:test_chaos.py:46 ✓ Retry logic: failed 2 times, succeeded on attempt 3
+WARNING  utils.retry:retry.py:42 [retry] always_fails failed on attempt 1/3: Always fails
+DEBUG    utils.retry:retry.py:46 [retry] Waiting 0.1s before retry...
+WARNING  utils.retry:retry.py:42 [retry] always_fails failed on attempt 2/3: Always fails
+DEBUG    utils.retry:retry.py:46 [retry] Waiting 0.1s before retry...
+WARNING  utils.retry:retry.py:42 [retry] always_fails failed on attempt 3/3: Always fails
+ERROR    utils.retry:retry.py:51 [retry] always_fails failed after 3 attempts
+INFO     ChaosTest:test_chaos.py:60 ✓ Retry exhausted — exception re-raised correctly
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (16ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ChaosTest:test_chaos.py:79 ✓ User API: available
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "Test", "body": "Body"}
+INFO     OrdersClient:logger.py:26 RESPONSE 500 (0ms)  body=Internal Server Error
+WARNING  ChaosTest:test_chaos.py:95 ⚠ Orders API failure detected — logging and continuing
+INFO     ChaosTest:test_chaos.py:103 ✓ Partial failure handled: Orders API: returned 500 — service unavailable
+INFO     OrdersClient:logger.py:20 REQUEST  GET https://jsonplaceholder.typicode.com/posts/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "GET /posts/1 HTTP/1.1" 200 None
+INFO     OrdersClient:logger.py:26 RESPONSE 200 (262ms)  body={
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/2  body=—
+INFO     ReqResClient:logger.py:26 RESPONSE 500 (0ms)  body=User service down
+INFO     ChaosTest:test_chaos.py:132 ✓ Inverse partial failure handled: User API down — cannot verify user exists
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/1 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (280ms)  body={"data":{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/3  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/3 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (12ms)  body={"data":{"id":3,"email":"emma.wong@reqres.in","first_name":"Emma","last_name":"Wong","avatar":"https://reqres.in/img/faces/3-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of painf
+INFO     ChaosTest:test_chaos.py:155 
+📋 Data Inconsistency Report:
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): countries.trevorblades.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (364ms)  body={"data":{"country":null}}
+INFO     ChaosTest:test_chaos.py:181 ✓ Null country data handled safely — no crash
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 999, "title": "Ghost User Order", "body": "no real user"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 89
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (94ms)  body={
+  "userId": 999,
+  "title": "Ghost User Order",
+  "body": "no real user",
+  "id": 101
+}
+INFO     ChaosTest:test_chaos.py:203 ✓ Enrichment failure handled: {'order_id': 101, 'user_id': 999, 'country_name': 'N/A', 'currency': 'N/A', 'enrichment_status': 'FAILED'}
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/1 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (9ms)  body={"data":{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ChaosTest:test_chaos.py:227 ✓ Request logging verified — observability working
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/9999  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/9999 HTTP/1.1" 404 2
+INFO     ReqResClient:logger.py:26 RESPONSE 404 (21ms)  body={}
+INFO     ChaosTest:test_chaos.py:247 
+🔍 Root Cause Analysis:
+  error_type: ResourceNotFound
+  service: UserService (ReqRes)
+  endpoint: /api/users/9999
+  status_code: 404
+  root_cause: User ID 9999 does not exist in the User Service
+  resolution: Verify userId before referencing in Orders. Cross-check with dataset.
+INFO     E2ETest:test_e2e.py:27 STEP 1: Login via ReqRes
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (29ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     E2ETest:test_e2e.py:32   ✓ Login successful — token=QpwL5tke4P...
+INFO     E2ETest:test_e2e.py:35 STEP 2: Fetch user profile
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (12ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     E2ETest:test_e2e.py:41   ✓ Profile fetched — Janet Weaver
+INFO     E2ETest:test_e2e.py:44 STEP 3: Create order via JSONPlaceholder
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 2, "title": "Order for Janet", "body": "Product: Laptop Stand x1"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 98
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (98ms)  body={
+  "userId": 2,
+  "title": "Order for Janet",
+  "body": "Product: Laptop Stand x1",
+  "id": 101
+}
+INFO     E2ETest:test_e2e.py:53   ✓ Order created — orderId=101
+INFO     E2ETest:test_e2e.py:56 STEP 4: Enrich with country data via GraphQL
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 129
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (42ms)  body={"data":{"country":{"currency":"USD,USN,USS","emoji":"🇺🇸","languages":[{"name":"English"}],"name":"United States"}}}
+INFO     E2ETest:test_e2e.py:65   ✓ Country enriched — United States (USD,USN,USS)
+INFO     E2ETest:test_e2e.py:68 STEP 5: Validate data consistency
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/1 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (11ms)  body={"data":{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/3  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/3 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (10ms)  body={"data":{"id":3,"email":"emma.wong@reqres.in","first_name":"Emma","last_name":"Wong","avatar":"https://reqres.in/img/faces/3-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of painf
+INFO     E2ETest:test_e2e.py:81   ✓ Consistency check done — 0 inconsistency(s) found
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (23ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "Order with bad country", "body": "test"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 85
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (97ms)  body={
+  "userId": 1,
+  "title": "Order with bad country",
+  "body": "test",
+  "id": 101
+}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (75ms)  body={"data":{"country":null}}
+WARNING  E2ETest:test_e2e.py:112 Country enrichment failed — null returned for code 'ZZ'
+INFO     E2ETest:test_e2e.py:118   ✓ Null country handled gracefully — fallback: UNKNOWN
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (21ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/2  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (19ms)  body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 2, "title": "Success test order", "body": "details"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 84
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (216ms)  body={
+  "userId": 2,
+  "title": "Success test order",
+  "body": "details",
+  "id": 101
+}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 122
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (127ms)  body={"data":{"country":{"currency":"EUR","emoji":"🇮🇪","languages":[{"name":"Irish"},{"name":"English"}],"name":"Ireland"}}}
+INFO     E2ETest:test_e2e.py:149 ✓ All success criteria met for e2e workflow
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 122
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (48ms)  body={"data":{"country":{"currency":"EUR","emoji":"🇮🇪","languages":[{"name":"Irish"},{"name":"English"}],"name":"Ireland"}}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 129
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (42ms)  body={"data":{"country":{"currency":"USD,USN,USS","emoji":"🇺🇸","languages":[{"name":"English"}],"name":"United States"}}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 128
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (41ms)  body={"data":{"country":{"currency":"GBP","emoji":"🇬🇧","languages":[{"name":"English"}],"name":"United Kingdom"}}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 111
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (47ms)  body={"data":{"country":{"currency":"EUR","emoji":"🇩🇪","languages":[{"name":"German"}],"name":"Germany"}}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 113
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (44ms)  body={"data":{"country":{"currency":"JPY","emoji":"🇯🇵","languages":[{"name":"Japanese"}],"name":"Japan"}}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 122
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (42ms)  body={"data":{"country":{"currency":"EUR","emoji":"🇮🇪","languages":[{"name":"Irish"},{"name":"English"}],"name":"Ireland"}}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query {\n          continent(code: \"EU\") {\n            name\n            countries {\n              name\n              currency\n            }\n          }\n        }\n       
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 563
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (43ms)  body={"data":{"continent":{"name":"Europe","countries":[{"currency":"EUR","name":"Andorra"},{"currency":"ALL","name":"Albania"},{"currency":"EUR","name":"Austria"},{"currency":"EUR","name":"Åland"},{"currency":"BAM","name":"Bosnia and Herzegovina"},{"currency":"EUR","name":"Belgium"},{"currency":"BGN","n
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (62ms)  body={"data":{"country":null}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (63ms)  body={"data":{"country":null}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (67ms)  body={"data":{"country":null}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (74ms)  body={"data":{"country":null}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (62ms)  body={"data":{"country":null}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query GetCountry($code: ID!) {\n          country(code: $code) {\n            name\n            currency\n            emoji\n            languages {\n              name\n         
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 45
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (59ms)  body={"data":{"country":null}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "this is not valid graphql { }"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 400 286
+INFO     GraphQLClient:logger.py:26 RESPONSE 400 (18ms)  body={"errors":[{"message":"The request did not contain a valid GraphQL request.  Batch queries and APQ request are not currently supported for this API. Please ensure that your request contains a valid query and try again.","extensions":{"stellate":{"code":"INVALID_QUERY","details":{}}}}]}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "{ country(code: \"US\") { nonExistentField } }"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 166
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (57ms)  body={"errors":[{"message":"Cannot query field \"nonExistentField\" on type \"Country\".","locations":[{"line":3,"column":5}],"extensions":{"code":"GRAPHQL_VALIDATION_FAILED"}}]}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query {\n          country(code: \"US\") {\n            name\n          }\n        }\n        "}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 68
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (43ms)  body={"data":{"country":{"name":"United States"}}}
+INFO     GraphQLClient:logger.py:20 REQUEST  POST https://countries.trevorblades.com/graphql  body={"query": "\n        query {\n          country(code: \"US\") {\n            name\n            native\n            capital\n            currency\n            emoji\n            languages { name native
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://countries.trevorblades.com:443 "POST /graphql HTTP/1.1" 200 184
+INFO     GraphQLClient:logger.py:26 RESPONSE 200 (44ms)  body={"data":{"country":{"native":"United States","capital":"Washington D.C.","currency":"USD,USN,USS","emoji":"🇺🇸","languages":[{"name":"English","native":"English"}],"continent":{"name":"North America"},"name":"United States"}}}
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "Order #101", "body": "Product details here"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 89
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (86ms)  body={
+  "userId": 1,
+  "title": "Order #101",
+  "body": "Product details here",
+  "id": 101
+}
+INFO     OrdersClient:logger.py:20 REQUEST  POST (empty) https://jsonplaceholder.typicode.com/posts  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 15
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (85ms)  body={
+  "id": 101
+}
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "Order #001", "body": "First order - laptop"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 89
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (142ms)  body={
+  "userId": 1,
+  "title": "Order #001",
+  "body": "First order - laptop",
+  "id": 101
+}
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 2, "title": "Order #002", "body": "Second order - phone"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 89
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (100ms)  body={
+  "userId": 2,
+  "title": "Order #002",
+  "body": "Second order - phone",
+  "id": 101
+}
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 5, "title": "Order #005", "body": "Fifth order - tablet"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 89
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (107ms)  body={
+  "userId": 5,
+  "title": "Order #005",
+  "body": "Fifth order - tablet",
+  "id": 101
+}
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 10, "title": "Order #010", "body": "Tenth order - headphones"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 94
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (89ms)  body={
+  "userId": 10,
+  "title": "Order #010",
+  "body": "Tenth order - headphones",
+  "id": 101
+}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 86
+INFO     OrdersClient:logger.py:20 REQUEST  GET https://jsonplaceholder.typicode.com/posts  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "GET /posts HTTP/1.1" 200 None
+INFO     OrdersClient:logger.py:26 RESPONSE 200 (14ms)  body=[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architect
+INFO     OrdersClient:logger.py:20 REQUEST  GET https://jsonplaceholder.typicode.com/posts/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "GET /posts/1 HTTP/1.1" 200 None
+INFO     OrdersClient:logger.py:26 RESPONSE 200 (8ms)  body={
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+INFO     OrdersClient:logger.py:20 REQUEST  GET https://jsonplaceholder.typicode.com/posts/999999  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "GET /posts/999999 HTTP/1.1" 404 2
+INFO     OrdersClient:logger.py:26 RESPONSE 404 (10ms)  body={}
+INFO     OrdersClient:logger.py:20 REQUEST  GET https://jsonplaceholder.typicode.com/posts?userId=1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "GET /posts?userId=1 HTTP/1.1" 200 None
+INFO     OrdersClient:logger.py:26 RESPONSE 200 (10ms)  body=[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architect
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "Duplicate Order", "body": "same content"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 86
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (101ms)  body={
+  "userId": 1,
+  "title": "Duplicate Order",
+  "body": "same content",
+  "id": 101
+}
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "Duplicate Order", "body": "same content"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 86
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (95ms)  body={
+  "userId": 1,
+  "title": "Duplicate Order",
+  "body": "same content",
+  "id": 101
+}
+INFO     OrdersClient:logger.py:20 REQUEST  PUT https://jsonplaceholder.typicode.com/posts/1  body={"id": 1, "userId": 1, "title": "Updated Title", "body": "Updated body"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "PUT /posts/1 HTTP/1.1" 200 None
+INFO     OrdersClient:logger.py:26 RESPONSE 200 (86ms)  body={
+  "id": 1,
+  "userId": 1,
+  "title": "Updated Title",
+  "body": "Updated body"
+}
+INFO     OrdersClient:logger.py:20 REQUEST  DELETE https://jsonplaceholder.typicode.com/posts/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "DELETE /posts/1 HTTP/1.1" 200 2
+INFO     OrdersClient:logger.py:26 RESPONSE 200 (101ms)  body={}
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/1  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/1 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (276ms)  body={"data":{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of
+INFO     ReqResClient:logger.py:20 REQUEST  GET https://reqres.in/api/users/3  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/3 HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (10ms)  body={"data":{"id":3,"email":"emma.wong@reqres.in","first_name":"Emma","last_name":"Wong","avatar":"https://reqres.in/img/faces/3-image.jpg"},"support":{"url":"https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Become a better CTO. A playbook of painf
+INFO     HttpbinClient:logger.py:20 REQUEST  GET https://httpbin.org/delay/3  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (2): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/3 HTTP/1.1" 200 358
+INFO     HttpbinClient:logger.py:26 RESPONSE 200 (3629ms)  body={
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.33.0", 
+    "X-Amzn-Trace-Id": "Root=1-69d7d236-5e1a0f916b83b2de0bcd6a8c"
+  }, 
+  "origin": "8
+INFO     PerformanceTest:test_performance.py:86 ✓ Baseline: 3.63s for /delay/3
+INFO     HttpbinClient:logger.py:20 REQUEST  GET https://httpbin.org/status/200  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /status/200 HTTP/1.1" 200 0
+INFO     HttpbinClient:logger.py:26 RESPONSE 200 (182ms)  body=—
+INFO     HttpbinClient:logger.py:20 REQUEST  GET https://httpbin.org/status/404  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /status/404 HTTP/1.1" 404 0
+INFO     HttpbinClient:logger.py:26 RESPONSE 404 (352ms)  body=—
+INFO     HttpbinClient:logger.py:20 REQUEST  GET https://httpbin.org/status/500  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /status/500 HTTP/1.1" 500 0
+INFO     HttpbinClient:logger.py:26 RESPONSE 500 (91ms)  body=—
+INFO     PerformanceTest:test_performance.py:93 ✓ httpbin status code simulation works correctly
+INFO     HttpbinClient:logger.py:20 REQUEST  GET https://httpbin.org/bearer  body=—
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /bearer HTTP/1.1" 200 59
+INFO     HttpbinClient:logger.py:26 RESPONSE 200 (91ms)  body={
+  "authenticated": true, 
+  "token": "myvalidtoken123"
+}
+
+INFO     PerformanceTest:test_performance.py:101 ✓ Bearer auth accepted by httpbin
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /bearer HTTP/1.1" 401 0
+INFO     PerformanceTest:test_performance.py:108 ✓ Missing token correctly rejected with 401
+INFO     PerformanceTest:test_performance.py:121 
+Running 10 concurrent users against /delay/1...
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+INFO     PerformanceTest:test_performance.py:55 
+=======================================================
+INFO     PerformanceTest:test_performance.py:56   Performance Report: 10 concurrent users / delay=1s
+INFO     PerformanceTest:test_performance.py:57 =======================================================
+INFO     PerformanceTest:test_performance.py:58   Total requests : 10
+INFO     PerformanceTest:test_performance.py:59   Successes      : 10
+INFO     PerformanceTest:test_performance.py:60   Failures       : 0
+INFO     PerformanceTest:test_performance.py:61   Failure rate   : 0.0%
+INFO     PerformanceTest:test_performance.py:62   Avg time       : 2.50s
+INFO     PerformanceTest:test_performance.py:63   p50 time       : 2.46s
+INFO     PerformanceTest:test_performance.py:64   p95 time       : 2.72s
+INFO     PerformanceTest:test_performance.py:65   Min time       : 2.45s
+INFO     PerformanceTest:test_performance.py:66   Max time       : 2.72s
+INFO     PerformanceTest:test_performance.py:70 =======================================================
+INFO     PerformanceTest:test_performance.py:129 ✓ 10 concurrent users — p95=2.72s, fail_rate=0.0%
+INFO     PerformanceTest:test_performance.py:137 Running load comparison: 10 vs 20 users...
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+INFO     PerformanceTest:test_performance.py:55 
+=======================================================
+INFO     PerformanceTest:test_performance.py:56   Performance Report: 10 users
+INFO     PerformanceTest:test_performance.py:57 =======================================================
+INFO     PerformanceTest:test_performance.py:58   Total requests : 10
+INFO     PerformanceTest:test_performance.py:59   Successes      : 10
+INFO     PerformanceTest:test_performance.py:60   Failures       : 0
+INFO     PerformanceTest:test_performance.py:61   Failure rate   : 0.0%
+INFO     PerformanceTest:test_performance.py:62   Avg time       : 2.66s
+INFO     PerformanceTest:test_performance.py:63   p50 time       : 2.55s
+INFO     PerformanceTest:test_performance.py:64   p95 time       : 3.11s
+INFO     PerformanceTest:test_performance.py:65   Min time       : 2.55s
+INFO     PerformanceTest:test_performance.py:66   Max time       : 3.11s
+INFO     PerformanceTest:test_performance.py:70 =======================================================
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): httpbin.org:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "GET /delay/1 HTTP/1.1" 200 358
+INFO     PerformanceTest:test_performance.py:55 
+=======================================================
+INFO     PerformanceTest:test_performance.py:56   Performance Report: 20 users
+INFO     PerformanceTest:test_performance.py:57 =======================================================
+INFO     PerformanceTest:test_performance.py:58   Total requests : 20
+INFO     PerformanceTest:test_performance.py:59   Successes      : 20
+INFO     PerformanceTest:test_performance.py:60   Failures       : 0
+INFO     PerformanceTest:test_performance.py:61   Failure rate   : 0.0%
+INFO     PerformanceTest:test_performance.py:62   Avg time       : 3.80s
+INFO     PerformanceTest:test_performance.py:63   p50 time       : 3.70s
+INFO     PerformanceTest:test_performance.py:64   p95 time       : 4.74s
+INFO     PerformanceTest:test_performance.py:65   Min time       : 3.63s
+INFO     PerformanceTest:test_performance.py:66   Max time       : 4.74s
+INFO     PerformanceTest:test_performance.py:70 =======================================================
+INFO     PerformanceTest:test_performance.py:145 
+📊 Degradation Analysis:
+INFO     PerformanceTest:test_performance.py:146   p95 at 10 users: 3.11s
+INFO     PerformanceTest:test_performance.py:147   p95 at 20 users: 4.74s
+INFO     PerformanceTest:test_performance.py:148   Degradation:     52% slower
+INFO     HttpbinClient:logger.py:20 REQUEST  POST https://httpbin.org/anything  body={"userId": 1, "orderId": 101, "action": "test"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://httpbin.org:443 "POST /anything HTTP/1.1" 200 583
+INFO     HttpbinClient:logger.py:26 RESPONSE 200 (97ms)  body={
+  "args": {}, 
+  "data": "{\"userId\": 1, \"orderId\": 101, \"action\": \"test\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Content-Length": "47", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "U
+INFO     PerformanceTest:test_performance.py:162 ✓ Request reflection confirmed — payload echoed back correctly
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 401 854
+INFO     SecurityTest:test_security.py:39 No-token request → HTTP 401
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 401 1056
+INFO     SecurityTest:test_security.py:61 Fake-token request → HTTP 401
+INFO     ReqResClient:logger.py:20 REQUEST  POST https://reqres.in/api/login  body={"email": "eve.holt@reqres.in", "password": "cityslicka"}
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 200 None
+INFO     ReqResClient:logger.py:26 RESPONSE 200 (275ms)  body={"token":"QpwL5tke4Pnpja7X4","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"Your data persists here. Add auth, logs, and custom schemas 
+INFO     ReqResClient:reqres_client.py:41 Login successful — token=QpwL5tke4Pnpja7X4
+INFO     ReqResClient:reqres_client.py:95 Logged out — token cleared
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 401 1056
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "POST /api/login HTTP/1.1" 401 895
+INFO     SecurityTest:test_security.py:126 
+🔐 Rate Limit Test Results:
+INFO     SecurityTest:test_security.py:127   Requests sent:   15 in 4.1s
+INFO     SecurityTest:test_security.py:128   Successes (200): 0
+INFO     SecurityTest:test_security.py:129   Rate limited:    0
+WARNING  SecurityTest:test_security.py:132 SECURITY FINDING: No rate limiting detected.
+  All 15 rapid login requests succeeded (HTTP 200).
+  Risk: Brute-force login attacks are trivially possible.
+  Fix: Implement rate limiting (e.g. 10 req/min per IP).
+  Severity: LOW for demo API, HIGH for production.
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "<script>alert('XSS')</script>", "body": "body with <script>alert('XSS')</script>"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 127
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (400ms)  body={
+  "userId": 1,
+  "title": "<script>alert('XSS')</script>",
+  "body": "body with <script>alert('XSS')</script>",
+  "id": 101
+}
+WARNING  SecurityTest:test_security.py:158 API accepts unsanitised XSS payload in title field: <script>alert('XSS')</script>
+  Risk: If this data is rendered in a browser without encoding, XSS fires.
+  Fix:  Sanitise all user input on write and encode on render.
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "<img src=x onerror=alert(1)>", "body": "body with <img src=x onerror=alert(1)>"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 125
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (106ms)  body={
+  "userId": 1,
+  "title": "<img src=x onerror=alert(1)>",
+  "body": "body with <img src=x onerror=alert(1)>",
+  "id": 101
+}
+WARNING  SecurityTest:test_security.py:158 API accepts unsanitised XSS payload in title field: <img src=x onerror=alert(1)>
+  Risk: If this data is rendered in a browser without encoding, XSS fires.
+  Fix:  Sanitise all user input on write and encode on render.
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "'\"><svg onload=alert(1)>", "body": "body with '\"><svg onload=alert(1)>"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 119
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (115ms)  body={
+  "userId": 1,
+  "title": "'\"><svg onload=alert(1)>",
+  "body": "body with '\"><svg onload=alert(1)>",
+  "id": 101
+}
+WARNING  SecurityTest:test_security.py:158 API accepts unsanitised XSS payload in title field: '"><svg onload=alert(1)>
+  Risk: If this data is rendered in a browser without encoding, XSS fires.
+  Fix:  Sanitise all user input on write and encode on render.
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "javascript:alert(1)", "body": "body with javascript:alert(1)"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 107
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (210ms)  body={
+  "userId": 1,
+  "title": "javascript:alert(1)",
+  "body": "body with javascript:alert(1)",
+  "id": 101
+}
+WARNING  SecurityTest:test_security.py:158 API accepts unsanitised XSS payload in title field: javascript:alert(1)
+  Risk: If this data is rendered in a browser without encoding, XSS fires.
+  Fix:  Sanitise all user input on write and encode on render.
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "' OR '1'='1", "body": "sql injection test"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 88
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (202ms)  body={
+  "userId": 1,
+  "title": "' OR '1'='1",
+  "body": "sql injection test",
+  "id": 101
+}
+INFO     SecurityTest:test_security.py:175 SQL payload accepted by API: ' OR '1'='1 → HTTP 201
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "'; DROP TABLE users; --", "body": "sql injection test"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 100
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (198ms)  body={
+  "userId": 1,
+  "title": "'; DROP TABLE users; --",
+  "body": "sql injection test",
+  "id": 101
+}
+INFO     SecurityTest:test_security.py:175 SQL payload accepted by API: '; DROP TABLE users; -- → HTTP 201
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "1; SELECT * FROM users", "body": "sql injection test"}
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 99
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (202ms)  body={
+  "userId": 1,
+  "title": "1; SELECT * FROM users",
+  "body": "sql injection test",
+  "id": 101
+}
+INFO     SecurityTest:test_security.py:175 SQL payload accepted by API: 1; SELECT * FROM users → HTTP 201
+INFO     OrdersClient:logger.py:20 REQUEST  POST https://jsonplaceholder.typicode.com/posts  body={"userId": 1, "title": "Large payload test", "body": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 118
+INFO     OrdersClient:logger.py:26 RESPONSE 201 (202ms)  body={
+  "userId": 1,
+  "title": "Large payload test",
+  "body": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+INFO     SecurityTest:test_security.py:185 10KB payload → HTTP 201
+WARNING  SecurityTest:test_security.py:188 No payload size limit: 10KB body accepted.
+  Risk: DoS via large request bodies in production.
+  Fix: Enforce max request body size (e.g. 1MB).
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): reqres.in:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://reqres.in:443 "DELETE /api/login HTTP/1.1" 401 895
+INFO     SecurityTest:test_security.py:251 
+============================================================
+INFO     SecurityTest:test_security.py:252   SECURITY FINDINGS REPORT
+INFO     SecurityTest:test_security.py:253 ============================================================
+INFO     SecurityTest:test_security.py:255 
+  [BUG-01] Broken Authentication — No Token Required
+    Severity: HIGH | Priority: P1
+    Endpoint: GET /api/users/{id}
+    Impact:   Any unauthenticated user can access PII
+    Fix:      Add token validation middleware
+INFO     SecurityTest:test_security.py:255 
+  [BUG-02] Token Not Invalidated on Logout
+    Severity: MEDIUM | Priority: P2
+    Endpoint: POST /api/login → GET /api/users
+    Impact:   Replay attacks — stolen token usable indefinitely
+    Fix:      Implement token revocation or short-lived JWTs
+INFO     SecurityTest:test_security.py:255 
+  [BUG-03] No Rate Limiting on Login
+    Severity: LOW | Priority: P3
+    Endpoint: POST /api/login
+    Impact:   Brute-force login attacks trivially possible
+    Fix:      Implement rate limiting (10 req/min per IP)
+INFO     SecurityTest:test_security.py:255 
+  [BUG-04] No Input Sanitisation on Order Fields
+    Severity: MEDIUM | Priority: P2
+    Endpoint: POST /posts
+    Impact:   XSS if output rendered without encoding
+    Fix:      Sanitise input on write, encode on render
+INFO     SecurityTest:test_security.py:262 
+============================================================
+INFO     WDM:logger.py:11 ====== WebDriver manager ======
+INFO     WDM:logger.py:11 Get LATEST chromedriver version for google-chrome
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): googlechromelabs.github.io:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 16096
+INFO     WDM:logger.py:11 Get LATEST chromedriver version for google-chrome
+DEBUG    urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): googlechromelabs.github.io:443
+DEBUG    urllib3.connectionpool:connectionpool.py:544 https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 16096
+INFO     WDM:logger.py:11 Driver [C:\Users\saiga\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+DEBUG    selenium.webdriver.common.driver_finder:driver_finder.py:60 Skipping Selenium Manager; path to chrome driver specified in Service class: C:\Users\saiga\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver

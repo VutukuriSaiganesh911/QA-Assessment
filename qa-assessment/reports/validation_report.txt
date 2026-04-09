@@ -1,0 +1,26 @@
+
+============================================================
+  DATA VALIDATION REPORT
+  Generated: 2026-04-09 15:26:19
+  Duration:  0.0s
+============================================================
+
+  CHECKS:
+    Passed : 3
+    Failed : 1
+    Total  : 4
+
+  ISSUES FOUND:
+    HIGH   : 1
+    MEDIUM : 0
+    LOW    : 0
+
+  DATASET SIZES:
+    sample_users                  : 2 rows
+    sample_orders                 : 2 rows
+
+  ISSUE DETAILS:
+    [HIGH] DATA INCONSISTENCY: Orders reference userId that does not exist
+          → order_id=102 references userId=3 — user NOT in dataset
+
+============================================================
